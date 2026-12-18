@@ -1,6 +1,6 @@
 # O ticket médio quebra quando um estado não vende
 
-**De:** Diego, do Comercial
+**De:** Eduardo, da Diretoria Comercial
 
 > Todo dia, o programa do ticket médio mostra quanto vale, em média, um pedido de cada estado.
 > Hoje o RJ não teve pedido, e o programa parou com um erro de divisão. Quando um estado não

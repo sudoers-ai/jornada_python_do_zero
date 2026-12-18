@@ -1,6 +1,6 @@
 # O relatório da semana perdeu o último dia
 
-**De:** Carla, da Logística
+**De:** Paulo, da Logística
 
 > O relatório de entregas mostra seis dias, e a semana tem sete: o domingo (13/12) sumiu, e o
 > total ficou sem as entregas dele. O próprio relatório diz "em 7 dias" no fim. Conserte

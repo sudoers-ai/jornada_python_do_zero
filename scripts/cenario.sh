@@ -11,8 +11,8 @@
 #   make cenario c=0      desfaz os chamados abertos (apaga as pastas deles em chamados/)
 #
 # Cada chamado e uma pasta em cenarios/<c>/ (veja cenarios/README.md). O
-# estado fica em .cenarios/, fora do git. O repositorio nao sabe de moedas:
-# o relogio e as moedas sao da Jornada.
+# estado fica em .cenarios/, fora do git. O repositorio nao sabe de pontos:
+# o relogio e o placar sao da Jornada.
 # ==========================================================================
 set -uo pipefail
 cd "$(dirname "$0")/.." && . scripts/comum.sh

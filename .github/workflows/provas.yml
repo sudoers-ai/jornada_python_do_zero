@@ -1,0 +1,40 @@
+# Prova publica da disciplina (roda nos servidores gratuitos do GitHub).
+# Esta disciplina roda na maquina do aluno (python3, make e bash), SEM Docker e
+# SEM banco: por isso nao ha "make instalar". Contrato do Makefile:
+#   testar-sem-solucao = a trilha e os chamados reprovam sem nada feito + docs.
+#   testar-com-solucao SOLUCOES=<pasta> = com as solucoes/respostas privadas,
+#                      aprovam (usado so pelo repositorio privado de provas).
+# As conferencias tambem rodam na imagem liga-base da familia, a mesma opcao
+# que a disciplina oferece com "make conferir-liga". Nenhum passo imprime
+# solucao nem gabarito: so o nome do item e aprovado/reprovado.
+name: provas
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  na-maquina:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: testar sem solucao (python3 da maquina)
+        run: make testar-sem-solucao
+
+  na-liga-base:
+    runs-on: ubuntu-latest
+    # O container roda como o usuario do runner (uid 1001). Assim o checkout e o
+    # workspace ficam do runner, e o "Stop containers" do fim do job (que roda no
+    # host, como o runner) consegue acessa-los.
+    container:
+      image: ghcr.io/sudoers-ai/liga-base:2027.1
+      options: --user 1001:1001
+    steps:
+      - uses: actions/checkout@v4
+      - name: conferir a trilha e os chamados na imagem da Liga
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          bash scripts/testar_trilha.sh
+          bash scripts/testar_cenarios.sh

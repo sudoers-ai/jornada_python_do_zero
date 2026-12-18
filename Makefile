@@ -8,7 +8,13 @@
 .DEFAULT_GOAL := ajuda
 SHELL := /bin/bash
 
-.PHONY: ajuda verificar rodar status conferir limpar cenario dica cenarios testar-cenarios testar-dicas testar-trilha
+# A familia de imagens da Liga (so para a conferencia OPCIONAL em container;
+# a disciplina roda direto na sua maquina com o python3). Vem do liga.versao.
+FAMILIA   := $(shell sed -n 's/^FAMILIA=//p' liga.versao 2>/dev/null)
+LIGA_BASE := ghcr.io/sudoers-ai/liga-base:$(FAMILIA)
+
+.PHONY: ajuda verificar rodar status conferir limpar cenario dica cenarios testar-cenarios testar-dicas testar-trilha \
+        conferir-liga testar-docs testar-sem-solucao testar-com-solucao
 
 ajuda:       ## mostra esta ajuda
 	@echo ""
@@ -55,3 +61,24 @@ testar-dicas: ## (manutencao) segue a dica 3 de cada chamado ao pe da letra, num
 
 testar-trilha: ## (manutencao) cada etapa reprova o que esta errado, numa copia; s=PASTA confere tambem as respostas
 	@bash scripts/testar_trilha.sh $(s)
+
+# ---------------------------------------------------------- conferir na imagem da Liga
+conferir-liga: ## (opcional) roda as conferencias na imagem liga-base da Liga (precisa de Docker; a sua maquina nao muda)
+	@command -v docker >/dev/null 2>&1 || { echo "  Docker nao encontrado. Esta disciplina roda direto na sua maquina (python3, make e bash); rodar na imagem da Liga e so uma opcao."; exit 1; }
+	@echo "  Conferindo a trilha e os chamados em $(LIGA_BASE) (a sua maquina nao muda)..."
+	@docker run --rm --memory=1g -v "$(CURDIR)":/curso -w /curso $(LIGA_BASE) \
+	  bash -lc 'git config --global --add safe.directory /curso && bash scripts/testar_trilha.sh && bash scripts/testar_cenarios.sh'
+
+# -------------------------------------------------------- provas (publico/privado)
+testar-docs: ## (manutencao) sentinela: a familia fixada, sem latest, o elenco e sem "moeda" no texto do aluno
+	@bash scripts/testar_docs.sh
+
+testar-sem-solucao: ## (prova publica) a trilha e os chamados reprovam sem nada feito + docs
+	@$(MAKE) --no-print-directory testar-trilha
+	@$(MAKE) --no-print-directory testar-cenarios
+	@$(MAKE) --no-print-directory testar-docs
+
+testar-com-solucao: ## (prova privada) aplica as solucoes/respostas: aprovam (SOLUCOES=<pasta>)
+	@test -n "$(SOLUCOES)" || (echo "uso: make testar-com-solucao SOLUCOES=<pasta das solucoes>" && exit 1)
+	@$(MAKE) --no-print-directory testar-trilha s="$(SOLUCOES)"
+	@$(MAKE) --no-print-directory testar-cenarios s="$(SOLUCOES)"

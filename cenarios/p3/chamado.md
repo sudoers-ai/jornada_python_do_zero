@@ -1,6 +1,6 @@
 # A planilha do fornecedor não abre
 
-**De:** Fábio, das Compras
+**De:** Paulo, da Logística
 
 > Todo mês, o fornecedor manda o estoque numa planilha exportada do Excel,
 > `chamados/p3/estoque_fornecedor.csv`, e o nosso programa mostra e soma. Este mês ele nem abre

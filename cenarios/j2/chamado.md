@@ -1,6 +1,6 @@
 # A soma das vendas deu um número absurdo
 
-**De:** Rafael, do Financeiro
+**De:** Rafaela, da Controladoria
 
 > O relatório da semana diz que no dia 01/12 vendemos R$ 12080. A loja vendeu R$ 120 e o site,
 > R$ 80: o certo é R$ 200. E o total da semana passou de R$ 200 mil. Conserte

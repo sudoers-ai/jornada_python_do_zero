@@ -1,0 +1,5 @@
+# A familia de imagens da Liga que a conferencia OPCIONAL desta disciplina usa.
+# Python do zero roda na sua maquina (o python3 e a licao) e usa os seus
+# proprios dados didaticos (dados/*.csv); nao carrega um banco nem um momento.
+# Por isso ha FAMILIA (para a conferencia opcional em container) e nao MOMENTO.
+FAMILIA=2027.1
