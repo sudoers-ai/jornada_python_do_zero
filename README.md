@@ -114,6 +114,10 @@ com outros dados: o conserto precisa valer para qualquer arquivo, e não só par
 > **Meu trabalho**. Lá o chamado tem relógio, cada dica mostra o preço antes de abrir e
 > cada chamado resolvido vale 🪙 moedas da Liga.
 
+> 👥 **Ainda não é da Liga?** Entre no grupo da Liga no WhatsApp e fale com o Cogno:
+> [chat do Cogno](https://chat.whatsapp.com/H4YLXAEe17L5ZasNJ1jmXf). As aulas são de graça, no
+> canal da Sudoers, e é pelo Cogno que você pega os chamados e recebe a sua nota.
+
 Para quem mantém o repositório: [como os chamados e as conferências são feitos](./cenarios/README.md).
 
 ## 🧰 Comandos do dia a dia
