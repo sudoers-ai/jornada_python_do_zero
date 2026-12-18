@@ -33,6 +33,7 @@ md() {   # markdown simples, legivel no terminal; o codigo entre cercas sai como
   awk -v nb="$NB" -v nf="$NF" -v c="$CRASE" '
     index($0, c c c) == 1 { dentro = !dentro; next }
     dentro { print; next }
+    /^[ \t]*<!--.*-->[ \t]*$/ { next }
     {
       if (match($0, /^#+ /)) $0 = nb substr($0, RLENGTH + 1) nf
       while (match($0, /\*\*[^*]+\*\*/)) $0 = substr($0, 1, RSTART - 1) nb substr($0, RSTART + 2, RLENGTH - 4) nf substr($0, RSTART + RLENGTH)
