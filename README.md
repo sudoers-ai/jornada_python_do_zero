@@ -178,3 +178,21 @@ Deixe seu like e comentário nos vídeos do YouTube, isso ajuda e incentiva noss
 ---
 
 # ➡️ Comece em [trilha/01_primeiro_programa/README.md](./trilha/01_primeiro_programa/README.md)
+
+<!-- videos:inicio apoio -->
+## 🎬 Cortes de apoio
+
+Cortes rápidos sobre a linguagem Python e os tipos de dados.
+
+**Python e as linguagens de programação**
+
+- [Python  Programar Virou Quase uma Conversa](https://www.youtube.com/shorts/fLYaOSMTjXg)
+- [Evolução das Linguagens de Programação  De Binário a Python](https://www.youtube.com/shorts/KqLuSJtyWAw)
+- [Paradigmas de Programação  Imperativo, OO e Funcional](https://www.youtube.com/shorts/rmK3gbu-ymk)
+- [Python vs Scala  Qual Linguagem Aprender em 2026](https://www.youtube.com/shorts/3NsRk4yxjJo)
+
+**Tipos de dados**
+
+- [Engenheiro de Dados  Tudo sobre Tipagem de Dados](https://www.youtube.com/shorts/pyyE-6BX-rw)
+- [Desvendando os Tipos de Dados  Guia Completo para Iniciantes](https://www.youtube.com/shorts/fAVSGd-krfk)
+<!-- videos:fim apoio -->

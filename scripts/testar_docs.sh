@@ -72,6 +72,10 @@ for c in j1 j2 j3 p1 p2 p3 s1 s2 s3; do
 done
 [ "$elenco_ok" -eq 1 ] && ok "os 9 chamados seguem o elenco fixo da Liga"
 
+# as secoes de video geradas (videos.yml) batem com o catalogo (so python3)
+if python3 gerar_videos.py --conferir >/dev/null 2>&1; then ok "as secoes de video batem com o catalogo"
+else fal "as secoes de video nao batem com o catalogo (rode: python3 gerar_videos.py --conferir)"; fi
+
 echo
 if [ "$falhas" -gt 0 ]; then echo "X $falhas problema(s) na documentacao."; exit 1; fi
 echo "OK documentacao conferida."
