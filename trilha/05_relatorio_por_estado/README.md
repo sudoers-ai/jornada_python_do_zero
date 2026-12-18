@@ -8,6 +8,12 @@ Os pedidos de verdade não ficam escritos no programa: ficam num arquivo. O `dad
 pedidos da semana, e a diretoria quer saber, por estado, quantos pedidos foram e quanto vendeu. Para
 juntar os valores por estado, você usa um **dicionário**.
 
+## 📺 Vídeos desta etapa
+
+- [Python (1,14) - Listas, tuplas, sets e dicionários](https://www.youtube.com/watch?v=O2inXBvcvrQ&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP&index=7) (21 min) — a parte de dicionários, para juntar os valores por estado.
+- [Python (1.23) - Manipulação de Arquivos](https://www.youtube.com/watch?v=gC1aINXOHoo&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP&index=16) (19 min) — abrir e ler arquivos, como o CSV de pedidos.
+- [Python (1.25) - Módulos e Pacotes](https://www.youtube.com/watch?v=dd0xaaw7bW0&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP&index=18) (7 min) — o `import`, que traz o módulo `csv`.
+
 ## Passo a passo
 
 **1. Crie o arquivo da etapa e olhe os dados:**

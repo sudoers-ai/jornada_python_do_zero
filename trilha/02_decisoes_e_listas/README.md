@@ -8,6 +8,12 @@ Até aqui, o programa faz sempre a mesma coisa. Na vida real, ele decide: entreg
 cobra frete ou não. Para isso existe o `if`. E a loja não tem um estado só: tem vários, guardados
 numa **lista**.
 
+## 📺 Vídeos desta etapa
+
+- [Python (1.13) - Operadores](https://www.youtube.com/watch?v=LVdG3_aZvIk&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP&index=6) (7 min) — as comparações (`==`, `>=`, `!=`) e os operadores.
+- [Python (1,14) - Listas, tuplas, sets e dicionários](https://www.youtube.com/watch?v=O2inXBvcvrQ&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP&index=7) (21 min) — listas (a parte de dicionários volta na etapa 5).
+- [Python (1.21) - Instruções e condicionais](https://www.youtube.com/watch?v=1tKtRBDBU04&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP&index=14) (10 min) — decidir com `if`, `elif` e `else`.
+
 ## Passo a passo
 
 **1. Crie o arquivo da etapa:**
