@@ -117,7 +117,7 @@ com outros dados: o conserto precisa valer para qualquer arquivo, e não só par
 
 > Quem é da Liga Sudoers (Os escolhidos) abre os chamados pela **Jornada**, na tela
 > **Meu trabalho**. Lá o chamado tem relógio, cada dica mostra o custo antes de abrir e
-> cada chamado resolvido conta pontos na Liga.
+> cada chamado resolvido vale tokens de conhecimento da Liga.
 
 > 👥 **Ainda não é da Liga?** Entre no grupo da Liga no WhatsApp e fale com o Cogno:
 > [chat do Cogno](https://chat.whatsapp.com/H4YLXAEe17L5ZasNJ1jmXf). É pelo Cogno que você entra na
