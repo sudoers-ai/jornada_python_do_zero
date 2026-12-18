@@ -8,6 +8,10 @@ Na etapa 2, para dois pedidos você escreveu o `if` duas vezes. E com 2 mil pedi
 um pedaço do programa para cada item de uma lista. E, repetindo, dá para somar e contar: o total do
 dia, quantos pedidos foram grandes, qual foi o maior.
 
+## 📺 Vídeos desta etapa
+
+- [Python (1.22) - Laços e repetições](https://www.youtube.com/watch?v=ef5vDFjsFkI&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP&index=15) (15 min) — repetir com `for` para somar e contar.
+
 ## Passo a passo
 
 **1. Crie o arquivo da etapa:**

@@ -120,6 +120,44 @@ com outros dados: o conserto precisa valer para qualquer arquivo, e não só par
 
 Para quem mantém o repositório: [como os chamados e as conferências são feitos](./cenarios/README.md).
 
+## 📺 Vídeos das aulas
+
+Os vídeos são da série gratuita **Python (1.xx)** do canal [@TalkSudoers](https://www.youtube.com/@TalkSudoers),
+na ordem da [playlist da Jornada](https://www.youtube.com/watch?v=aQd5_vcn18U&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP). Cada aula diz antes de qual etapa assistir. Não é
+obrigatório: a trilha se faz só com os roteiros, mas os vídeos explicam o mesmo assunto em outra
+linguagem, para quem prefere ver antes de escrever.
+
+- [Do SQL ao Machine Learning: sua Jornada em Dados começa aqui](https://www.youtube.com/watch?v=aQd5_vcn18U&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP&index=1) (2 min) — a visão geral da Jornada em Dados e de onde esta disciplina entra; antes de começar a etapa 1
+- [Python (1.10) - Comandos e funções importantes](https://www.youtube.com/watch?v=M9a9kLTjtw4&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP&index=3) (21 min) — o `print` e os primeiros comandos do Python; antes da etapa 1
+- [Python (1.11) - Comandos e funções importantes (parte 2)](https://www.youtube.com/watch?v=ejx9GIEYm7Y&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP&index=4) (7 min) — mais comandos e funções do dia a dia; antes da etapa 1
+- [Python (1.12) - Tipos de dados](https://www.youtube.com/watch?v=AXJEvDkK6EY&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP&index=5) (23 min) — texto e número, e por que não se somam; antes da etapa 1
+- [Python (1.13) - Operadores](https://www.youtube.com/watch?v=LVdG3_aZvIk&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP&index=6) (7 min) — as contas e as comparações (`==`, `>=`, `!=`); antes da etapa 2
+- [Python (1,14) - Listas, tuplas, sets e dicionários](https://www.youtube.com/watch?v=O2inXBvcvrQ&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP&index=7) (21 min) — listas (etapa 2); a parte de dicionários volta na etapa 5
+- [Python (1.15) - Funções](https://www.youtube.com/watch?v=n_qDriajd1M&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP&index=8) (10 min) — criar funções com `def` e `return`; antes da etapa 4
+- [Python (1.16) - Funções parte 2](https://www.youtube.com/watch?v=o_pZgKb33O4&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP&index=9) (7 min) — parâmetros e valor de retorno; antes da etapa 4
+- [Python (1.17) Funções - parte 3](https://www.youtube.com/watch?v=ep43Y_KtHiY&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP&index=10) (4 min) — uma função que usa outra; antes da etapa 4
+- [Python (1.21) - Instruções e condicionais](https://www.youtube.com/watch?v=1tKtRBDBU04&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP&index=14) (10 min) — decidir com `if`, `elif` e `else`; antes da etapa 2
+- [Python (1.22) - Laços e repetições](https://www.youtube.com/watch?v=ef5vDFjsFkI&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP&index=15) (15 min) — repetir com `for` para somar e contar; antes da etapa 3
+- [Python (1.23) - Manipulação de Arquivos](https://www.youtube.com/watch?v=gC1aINXOHoo&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP&index=16) (19 min) — abrir e ler arquivos, como o CSV de pedidos; antes da etapa 5
+- [Python (1.25) - Módulos e Pacotes](https://www.youtube.com/watch?v=dd0xaaw7bW0&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP&index=18) (7 min) — o `import`, que traz o módulo `csv`; antes da etapa 5
+
+**Para ir além**
+
+Aulas da mesma série que vão além desta disciplina, ou usam outra ferramenta. Ficam de dica para
+quem quer continuar depois:
+
+- [Python (1.09) - IDE Jupyter](https://www.youtube.com/watch?v=IXY5UTl9W5s&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP&index=2) (1 min) — apresenta o Jupyter; aqui o curso usa só o `python3` e um editor, mas vale conhecer a ferramenta
+- [Python (1.18) - Manipulação de Strings](https://www.youtube.com/watch?v=mtrfnjeBCoU&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP&index=11) (15 min) — métodos de texto além do que a trilha pede
+- [Python (1.19) - Manipulação de Strings](https://www.youtube.com/watch?v=aEy_AahvQD0&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP&index=12) (21 min) — continuação da manipulação de texto
+- [Python (1.20) - Classes e Objetos](https://www.youtube.com/watch?v=xvpxZWWON4w&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP&index=13) (18 min) — orientação a objetos, assunto das disciplinas seguintes
+- [Python (1.24) - Exceções](https://www.youtube.com/watch?v=oDRxmSYw0Zo&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP&index=17) (7 min) — tratar erros com `try`/`except`; apoia os chamados do dia a dia
+- [Python (1.26) - Introdução, manipulação e visualização de dados no Pandas](https://www.youtube.com/watch?v=DMOymoucCLc&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP&index=19) (25 min) — Pandas, a biblioteca de análise de dados da Fase 3
+- [Python (1.27) - Introdução, manipulação e visualização de Dados no Pandas - Parte 2](https://www.youtube.com/watch?v=K6NO40vcl_k&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP&index=20) (14 min) — Pandas, parte 2
+- [Python (1.28) - Introdução, manipulação e visualização de Dados no Pandas - Parte 3](https://www.youtube.com/watch?v=2H38IZA3jd8&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP&index=21) (9 min) — Pandas, parte 3
+- [Python (1.29) - Introdução, manipulação e visualização de Dados no Pandas - Parte 4](https://www.youtube.com/watch?v=9YFCfzlEEHc&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP&index=22) (2 min) — Pandas, parte 4
+
+Deixe seu like e comentário nos vídeos do YouTube, isso ajuda e incentiva nosso trabalho.
+
 ## 🧰 Comandos do dia a dia
 
 | Comando | O que faz |

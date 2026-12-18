@@ -8,6 +8,12 @@ Uma regra que aparece em vários lugares, como a do frete, merece um nome. A **f
 de programa com nome: você escreve uma vez e usa quantas vezes quiser. Se a regra muda, muda num
 lugar só.
 
+## 📺 Vídeos desta etapa
+
+- [Python (1.15) - Funções](https://www.youtube.com/watch?v=n_qDriajd1M&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP&index=8) (10 min) — criar funções com `def` e `return`.
+- [Python (1.16) - Funções parte 2](https://www.youtube.com/watch?v=o_pZgKb33O4&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP&index=9) (7 min) — parâmetros e valor de retorno.
+- [Python (1.17) Funções - parte 3](https://www.youtube.com/watch?v=ep43Y_KtHiY&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP&index=10) (4 min) — uma função que usa outra.
+
 ## Passo a passo
 
 **1. Crie o arquivo da etapa:**

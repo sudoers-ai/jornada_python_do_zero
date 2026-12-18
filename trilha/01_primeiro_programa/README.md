@@ -9,6 +9,13 @@ Python lê o arquivo de cima para baixo e faz o que cada linha manda. Nesta etap
 seu primeiro programa: ele mostra na tela o resumo do dia da loja da Liga Sudoers, com uma conta
 que ele mesmo faz.
 
+## 📺 Vídeos desta etapa
+
+- [Do SQL ao Machine Learning: sua Jornada em Dados começa aqui](https://www.youtube.com/watch?v=aQd5_vcn18U&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP&index=1) (2 min) — a visão geral da Jornada, para saber onde você está.
+- [Python (1.10) - Comandos e funções importantes](https://www.youtube.com/watch?v=M9a9kLTjtw4&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP&index=3) (21 min) — o `print` e os primeiros comandos do Python.
+- [Python (1.11) - Comandos e funções importantes (parte 2)](https://www.youtube.com/watch?v=ejx9GIEYm7Y&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP&index=4) (7 min) — mais comandos e funções do dia a dia.
+- [Python (1.12) - Tipos de dados](https://www.youtube.com/watch?v=AXJEvDkK6EY&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP&index=5) (23 min) — texto e número, e por que não se somam.
+
 ## Passo a passo
 
 **1. Confira o terreno:**
