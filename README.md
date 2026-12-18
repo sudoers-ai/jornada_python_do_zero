@@ -80,6 +80,11 @@ seu nunca vai para o repositório do curso. Em cada etapa você escreve o progra
 * `make conferir e=N`: roda o programa e compara o que ele imprime com o esperado, linha por linha. A
   última linha diz o que está diferente: uma linha que falta, um número errado, um erro do Python.
 
+> **Opcional — conferir na imagem da Liga.** As outras disciplinas rodam numa imagem pronta da Liga.
+> Esta roda direto na sua máquina, com o `python3`, porque é a lição. Mesmo assim, se você tiver o
+> Docker, `make conferir-liga` roda a conferência da trilha e dos chamados dentro da imagem
+> `liga-base` da Liga, sem mexer na sua máquina.
+
 ## 🚨 Chamados do dia a dia
 
 Depois da trilha, os chamados: alguém da Liga pede um conserto, e o programa com defeito aparece
@@ -111,8 +116,8 @@ A conferência roda o programa consertado e compara o que ele imprime. Do `j2` e
 com outros dados: o conserto precisa valer para qualquer arquivo, e não só para o do chamado.
 
 > Quem é da Liga Sudoers (Os escolhidos) abre os chamados pela **Jornada**, na tela
-> **Meu trabalho**. Lá o chamado tem relógio, cada dica mostra o preço antes de abrir e
-> cada chamado resolvido vale 🪙 moedas da Liga.
+> **Meu trabalho**. Lá o chamado tem relógio, cada dica mostra o custo antes de abrir e
+> cada chamado resolvido vale tokens de conhecimento da Liga.
 
 > 👥 **Ainda não é da Liga?** Entre no grupo da Liga no WhatsApp e fale com o Cogno:
 > [chat do Cogno](https://chat.whatsapp.com/H4YLXAEe17L5ZasNJ1jmXf). É pelo Cogno que você entra na
@@ -168,7 +173,26 @@ Deixe seu like e comentário nos vídeos do YouTube, isso ajuda e incentiva noss
 | `make status` | onde eu parei? |
 | `make conferir e=N` | fiz certo? |
 | `make limpar` | **apaga** o seu trabalho (`meu/`, `saida/` e `chamados/`), para recomeçar do zero |
+| `make conferir-liga` | **(opcional)** confere a trilha e os chamados na imagem da Liga (precisa de Docker) |
 
 ---
 
 # ➡️ Comece em [trilha/01_primeiro_programa/README.md](./trilha/01_primeiro_programa/README.md)
+
+<!-- videos:inicio apoio -->
+## 🎬 Cortes de apoio
+
+Cortes rápidos sobre a linguagem Python e os tipos de dados.
+
+**Python e as linguagens de programação**
+
+- [Python  Programar Virou Quase uma Conversa](https://www.youtube.com/shorts/fLYaOSMTjXg)
+- [Evolução das Linguagens de Programação  De Binário a Python](https://www.youtube.com/shorts/KqLuSJtyWAw)
+- [Paradigmas de Programação  Imperativo, OO e Funcional](https://www.youtube.com/shorts/rmK3gbu-ymk)
+- [Python vs Scala  Qual Linguagem Aprender em 2026](https://www.youtube.com/shorts/3NsRk4yxjJo)
+
+**Tipos de dados**
+
+- [Engenheiro de Dados  Tudo sobre Tipagem de Dados](https://www.youtube.com/shorts/pyyE-6BX-rw)
+- [Desvendando os Tipos de Dados  Guia Completo para Iniciantes](https://www.youtube.com/shorts/fAVSGd-krfk)
+<!-- videos:fim apoio -->

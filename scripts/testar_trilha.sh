@@ -15,7 +15,10 @@
 set -uo pipefail
 raiz=$(cd "$(dirname "$0")/.." && pwd)
 S="${1:-}"
-[ -z "$S" ] || S=$(cd "$S" && pwd)
+if [ -n "$S" ]; then
+  S0="$S"
+  S=$(cd "$S" 2>/dev/null && pwd) || { echo "A pasta de soluções não existe: $S0" >&2; exit 1; }
+fi
 t=$(mktemp -d)
 (cd "$raiz" && git ls-files -z --cached --others --exclude-standard | tar --null -T - -cf - | tar -xf - -C "$t")
 cd "$t" || exit 1

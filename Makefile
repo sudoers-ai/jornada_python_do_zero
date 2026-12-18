@@ -8,7 +8,13 @@
 .DEFAULT_GOAL := ajuda
 SHELL := /bin/bash
 
-.PHONY: ajuda verificar rodar status conferir limpar cenario dica cenarios testar-cenarios testar-dicas testar-trilha
+# A familia de imagens da Liga (so para a conferencia OPCIONAL em container;
+# a disciplina roda direto na sua maquina com o python3). Vem do liga.versao.
+FAMILIA   := $(shell sed -n 's/^FAMILIA=//p' liga.versao 2>/dev/null)
+LIGA_BASE := ghcr.io/sudoers-ai/liga-base:$(FAMILIA)
+
+.PHONY: guarda-apagar ajuda verificar rodar status conferir limpar cenario dica cenarios testar-cenarios testar-dicas testar-trilha \
+        conferir-liga testar-docs testar-sem-solucao testar-com-solucao
 
 ajuda:       ## mostra esta ajuda
 	@echo ""
@@ -55,3 +61,36 @@ testar-dicas: ## (manutencao) segue a dica 3 de cada chamado ao pe da letra, num
 
 testar-trilha: ## (manutencao) cada etapa reprova o que esta errado, numa copia; s=PASTA confere tambem as respostas
 	@bash scripts/testar_trilha.sh $(s)
+
+# ---------------------------------------------------------- conferir na imagem da Liga
+conferir-liga: ## (opcional) roda as conferencias na imagem liga-base da Liga (precisa de Docker; a sua maquina nao muda)
+	@command -v docker >/dev/null 2>&1 || { echo "  Docker nao encontrado. Esta disciplina roda direto na sua maquina (python3, make e bash); rodar na imagem da Liga e so uma opcao."; exit 1; }
+	@git rev-parse --git-dir >/dev/null 2>&1 || { echo "  Esta pasta não é um repositório git (git clone): preciso do git para fazer a cópia da conferência."; exit 1; }
+	@echo "  Conferindo a trilha e os chamados em $(LIGA_BASE) (numa cópia; o que é seu não é tocado)..."
+	@set -e; t=$$(mktemp -d); trap 'rm -rf "$$t"' EXIT; \
+	  git archive HEAD | tar -x -C "$$t"; \
+	  docker run --rm --memory=1g --user "$$(id -u):$$(id -g)" -e HOME=/tmp -v "$$t":/curso -w /curso $(LIGA_BASE) \
+	    bash -lc 'git config --global --add safe.directory /curso && git init -q -b main && git add -A && git -c user.name=conferir -c user.email=conferir@localhost commit -q -m copia && bash scripts/testar_trilha.sh && bash scripts/testar_cenarios.sh'
+
+# -------------------------------------------------------- provas (publico/privado)
+testar-docs: ## (manutencao) sentinela: a familia fixada, sem latest, o elenco e sem "moeda" no texto do aluno
+	@bash scripts/testar_docs.sh
+
+# Guarda: a prova publica apaga e refaz o seu trabalho (chamados/ e .cenarios/) para testar do zero.
+# So roda no CI (CI=true) ou com SIM=1; sem isso explica e sai sem apagar nada.
+guarda-apagar:
+	@if [ "$${CI:-}" = "true" ] || [ "$(SIM)" = "1" ]; then exit 0; fi; \
+	  echo "Esta prova apaga e refaz chamados/ e .cenarios/."; \
+	  echo "Nada foi apagado. Rode só numa cópia de teste, com SIM=1 (make testar-sem-solucao SIM=1)."; \
+	  exit 1
+
+testar-sem-solucao: guarda-apagar ## (prova publica) a trilha e os chamados reprovam sem nada feito + docs
+	@$(MAKE) --no-print-directory testar-trilha
+	@$(MAKE) --no-print-directory testar-cenarios
+	@$(MAKE) --no-print-directory testar-docs
+
+testar-com-solucao: ## (prova privada) aplica as solucoes/respostas: aprovam (SOLUCOES=<pasta>)
+	@test -n "$(SOLUCOES)" || (echo "uso: make testar-com-solucao SOLUCOES=<pasta das solucoes>" && exit 1)
+	@test -d "$(SOLUCOES)" || { echo "A pasta de soluções não existe: $(SOLUCOES)"; exit 1; }
+	@$(MAKE) --no-print-directory testar-trilha s="$(SOLUCOES)"
+	@$(MAKE) --no-print-directory testar-cenarios s="$(SOLUCOES)"

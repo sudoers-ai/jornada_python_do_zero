@@ -1,6 +1,6 @@
 # O programa de boas-vindas não roda
 
-**De:** Marta, do Atendimento
+**De:** Carla, do Atendimento
 
 > Toda segunda, um programa manda as boas-vindas aos clientes novos da semana. Alguém mexeu
 > nele, e agora ele nem começa: o Python reclama antes de sair a primeira mensagem. Conserte

@@ -1,6 +1,6 @@
 # O relatório da diretoria está com as datas fora de ordem
 
-**De:** Íris, da Diretoria
+**De:** Teresa, diretora de Operações
 
 > Pedi as vendas por dia, da mais antiga para a mais nova, e veio 02/01/2026 em primeiro e
 > 30/11/2025 no fim. E o período diz "de 02/01/2026 a 30/11/2025". Conserte

@@ -1,6 +1,6 @@
 # O caixa não fecha, e a diferença é zero
 
-**De:** Gabi, da Contabilidade
+**De:** Rafaela, da Controladoria
 
 > O programa de fechamento soma os pagamentos do dia e compara com o extrato do banco. Hoje ele
 > diz "Caixa aberto: diferença de R$ -0.00", com os dois totais iguais na tela! Ou fecha, ou
