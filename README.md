@@ -89,7 +89,7 @@ Os seus programas ficam em `meu/` (de `meu/e1.py` a `meu/e5.py`), uma pasta que 
 seu nunca vai para o repositório do curso. Em cada etapa você escreve o programa, roda com
 `make rodar e=N` e confere com `make conferir e=N`.
 
-Para a entrega contar, clique em **Conferir** no app da Jornada. O `make conferir` no terminal serve para você ver o que falta. No fim, em **Meu trabalho**, clique em **Entregar**, depois em **Copiar a chave**, e cole a chave no grupo da Liga, e não no privado do Oráculo. O Cogno faz uma pergunta: segure a mensagem dele, toque em **Responder** e mande só a letra. Ele devolve um crédito (começa com `CREDITO-`): cole no campo **Código do Cogno**, em **Meu trabalho**.
+Para a entrega contar, clique em **Conferir** no app da Jornada. O `make conferir` no terminal serve para você ver o que falta. No fim, em **Meu trabalho**, clique em **Entregar**, depois em **Copiar a chave**, e cole a chave no grupo da Liga, e não no privado do Oráculo. O Cogno pode fazer uma pergunta: segure a mensagem dele, toque em **Responder** e mande só a letra. Depois ele devolve o crédito (começa com `CREDITO-`): copie a mensagem inteira e cole no campo **Código do Cogno**, em **Meu trabalho**.
 
 ## 🧭 Onde eu parei? Fiz certo?
 
