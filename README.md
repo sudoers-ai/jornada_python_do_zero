@@ -1,5 +1,8 @@
 # 🐍 Liga Sudoers — Python do zero
 
+> 🗺️ **Na Jornada, este curso é «A planilha que se copia toda sexta».** A primeira de Python, para quem nunca programou: variáveis, if, listas, for, funções e um relatório a partir de um CSV, em 5 etapas e 9 chamados. Não precisa de Docker.
+> Veja onde ele fica no [Mapa da Jornada](https://sudoers-ai.github.io/#/mapa/jornada_python_do_zero) e [como a Jornada funciona](https://sudoers-ai.github.io/#/como).
+
 > A primeira disciplina de Python da Liga Sudoers, para quem **nunca programou**. Você escreve
 > os primeiros programas, um passo de cada vez, com os dados da loja da Liga, que entrega em SP,
 > MG e RJ. **Sem Docker**: só o `python3` da sua máquina.
