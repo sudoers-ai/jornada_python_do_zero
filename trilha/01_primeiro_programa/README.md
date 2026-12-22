@@ -131,7 +131,7 @@ make conferir e=1
 
 Saída esperada: **✅ Etapa 1 conferida**. Se não, a última linha diz o que está diferente (uma linha
 que falta, um número errado, um erro do Python). Na Jornada, o **Conferir** da tela **Meu trabalho**
-roda este mesmo comando.
+roda este mesmo comando, e é ele que conta para a entrega.
 
 ---
 
