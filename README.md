@@ -64,7 +64,7 @@ cd jornada_python_do_zero
 
 É a mesma pasta do botão **Instalar**, então a Jornada reconhece a cópia. Se ela já estiver aberta, recarregue a página.
 
-Já baixou em outra pasta e ainda não clicou em **Instalar**? Mova a pasta do curso para `~/jornada` e recarregue a página. Se já clicou, peça ajuda na Recepção da Liga antes de mover.
+Já baixou em outra pasta e ainda não clicou em **Instalar**? No terminal, crie a pasta com `mkdir -p ~/jornada`, mova o curso com `mv ~/jornada_python_do_zero ~/jornada/` (se você baixou em outro lugar, troque `~/jornada_python_do_zero` por ele) e recarregue a página. Se já clicou, peça ajuda na Recepção da Liga antes de mover.
 
 **2. Confira o terreno:** digite `make verificar` no terminal da disciplina, dentro da Jornada, ou
 na janela do passo 1 (no Windows, o **Ubuntu**). Saída esperada: ✅ para python3, make e bash, e no
