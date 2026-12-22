@@ -85,9 +85,9 @@ guarda-apagar:
 	  exit 1
 
 testar-sem-solucao: guarda-apagar ## (prova publica) a trilha e os chamados reprovam sem nada feito + docs
-	@$(MAKE) --no-print-directory testar-trilha
-	@$(MAKE) --no-print-directory testar-cenarios
-	@$(MAKE) --no-print-directory testar-docs
+	@falhou=0; for prova in testar-trilha testar-cenarios testar-docs; do \
+	   $(MAKE) --no-print-directory $$prova || falhou=1; \
+	 done; exit $$falhou
 
 testar-com-solucao: ## (prova privada) aplica as solucoes/respostas: aprovam (SOLUCOES=<pasta>)
 	@test -n "$(SOLUCOES)" || (echo "uso: make testar-com-solucao SOLUCOES=<pasta das solucoes>" && exit 1)

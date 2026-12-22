@@ -73,7 +73,8 @@ done
 [ "$elenco_ok" -eq 1 ] && ok "os 9 chamados seguem o elenco fixo da Liga"
 
 # as secoes de video geradas (videos.yml) batem com o catalogo (so python3)
-if python3 gerar_videos.py --conferir >/dev/null 2>&1; then ok "as secoes de video batem com o catalogo"
+if ! command -v python3 >/dev/null 2>&1; then fal "falta o python3 nesta máquina: não deu para conferir as seções de vídeo"
+elif python3 gerar_videos.py --conferir >/dev/null 2>&1; then ok "as secoes de video batem com o catalogo"
 else fal "as secoes de video nao batem com o catalogo (rode: python3 gerar_videos.py --conferir)"; fi
 
 echo
