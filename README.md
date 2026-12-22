@@ -34,8 +34,8 @@ Nada de Docker nem de `pip install`: a disciplina usa só o que já vem com o Py
 
 Use o **Ubuntu do WSL2**, e não o PowerShell. Se ainda não tem: abra o PowerShell como
 administrador, rode `wsl --install`, reinicie e abra o **Ubuntu** pelo menu Iniciar. Dentro
-dele: `sudo apt update && sudo apt install -y python3 make git`. Clone o repositório na sua pasta
-do Ubuntu (`~`), e não em `/mnt/c`: lá tudo fica lento.
+dele: `sudo apt update && sudo apt install -y python3 make git`. Clone o repositório na pasta
+`~/jornada` do Ubuntu, e não em `/mnt/c`: lá tudo fica lento.
 
 Para o editor, instale o **VS Code** no Windows e, nele, a extensão **WSL**. Aí, dentro do Ubuntu,
 `code meu/e1.py` abre o arquivo no VS Code.
@@ -47,12 +47,16 @@ Linux: `sudo apt install -y python3 make git`. Mac: `xcode-select --install` ins
 
 ## ▶️ Começando em 5 minutos
 
-**1. Baixe o repositório.** Pela Jornada, clique em **Instalar** na disciplina. No terminal:
+**1. Baixe o repositório.** Pela Jornada, clique em **Instalar** na disciplina. No terminal, uma linha de cada vez:
 
 ```bash
+mkdir -p ~/jornada
+cd ~/jornada
 git clone https://github.com/sudoers-ai/jornada_python_do_zero.git
 cd jornada_python_do_zero
 ```
+
+É a mesma pasta do botão **Instalar**, então a Jornada reconhece a cópia. Se ela já estiver aberta, recarregue a página.
 
 **2. Confira o terreno:** `make verificar`. Saída esperada: ✅ para python3, make e bash, e no fim
 **Terreno pronto**.
