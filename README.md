@@ -21,6 +21,9 @@
 
 ## ✅ Pré-requisitos
 
+Ainda não fez o [**Primeiros passos na Jornada**](https://github.com/sudoers-ai/jornada_primeiros_passos)?
+Comece por ele: lá você aprende o terminal, o `make` e o git que esta disciplina usa.
+
 Nada de Docker nem de `pip install`: a disciplina usa só o que já vem com o Python.
 
 | O quê | Para quê | Como conferir |
@@ -34,8 +37,8 @@ Nada de Docker nem de `pip install`: a disciplina usa só o que já vem com o Py
 
 Use o **Ubuntu do WSL2**, e não o PowerShell. Se ainda não tem: abra o PowerShell como
 administrador, rode `wsl --install`, reinicie e abra o **Ubuntu** pelo menu Iniciar. Dentro
-dele: `sudo apt update && sudo apt install -y python3 make git`. Clone o repositório na sua pasta
-do Ubuntu (`~`), e não em `/mnt/c`: lá tudo fica lento.
+dele: `sudo apt update && sudo apt install -y python3 make git`. Clone o repositório na pasta
+`~/jornada` do Ubuntu, e não em `/mnt/c`: lá tudo fica lento.
 
 Para o editor, instale o **VS Code** no Windows e, nele, a extensão **WSL**. Aí, dentro do Ubuntu,
 `code meu/e1.py` abre o arquivo no VS Code.
@@ -47,15 +50,25 @@ Linux: `sudo apt install -y python3 make git`. Mac: `xcode-select --install` ins
 
 ## ▶️ Começando em 5 minutos
 
-**1. Baixe o repositório.** Pela Jornada, clique em **Instalar** na disciplina. No terminal:
+**1. Baixe o repositório.** Na sua Jornada, clique em **Instalar** em **Python do zero** e depois
+em **Abrir**. Prefere o terminal, em vez do clique? Abra outra janela (no Linux e no Mac, o
+Terminal; no Windows, o **Ubuntu**, pelo menu Iniciar, e não o PowerShell) e digite, uma linha de
+cada vez:
 
 ```bash
+mkdir -p ~/jornada
+cd ~/jornada
 git clone https://github.com/sudoers-ai/jornada_python_do_zero.git
 cd jornada_python_do_zero
 ```
 
-**2. Confira o terreno:** `make verificar`. Saída esperada: ✅ para python3, make e bash, e no fim
-**Terreno pronto**.
+É a mesma pasta do botão **Instalar**, então a Jornada reconhece a cópia. Se ela já estiver aberta, recarregue a página.
+
+Já baixou em outra pasta e ainda não clicou em **Instalar**? No terminal, crie a pasta com `mkdir -p ~/jornada`, mova o curso com `mv ~/jornada_python_do_zero ~/jornada/` (se você baixou em outro lugar, troque `~/jornada_python_do_zero` por ele) e recarregue a página. Se já clicou, peça ajuda na Recepção da Liga antes de mover.
+
+**2. Confira o terreno:** digite `make verificar` no terminal da disciplina, dentro da Jornada, ou
+na janela do passo 1 (no Windows, o **Ubuntu**). Saída esperada: ✅ para python3, make e bash, e no
+fim **Terreno pronto**.
 
 > **Se deu errado:** "python3 não encontrado" ou "é antigo" quer dizer que falta instalar (ou
 > atualizar) o Python: veja os pré-requisitos. "make: command not found" quer dizer que falta o `make`.
@@ -75,6 +88,8 @@ cd jornada_python_do_zero
 Os seus programas ficam em `meu/` (de `meu/e1.py` a `meu/e5.py`), uma pasta que o git ignora: o que é
 seu nunca vai para o repositório do curso. Em cada etapa você escreve o programa, roda com
 `make rodar e=N` e confere com `make conferir e=N`.
+
+Para a entrega contar, clique em **Conferir** no app da Jornada. O `make conferir` no terminal serve para você ver o que falta. No fim, em **Meu trabalho**, clique em **Entregar**, depois em **Copiar a chave**, e cole a chave no grupo da Liga, e não no privado do Oráculo. O Cogno pode fazer uma pergunta: segure a mensagem dele, toque em **Responder** e mande só a letra. Depois ele devolve o crédito (começa com `CREDITO-`): copie a mensagem inteira e cole no campo **Código do Cogno**, em **Meu trabalho**.
 
 ## 🧭 Onde eu parei? Fiz certo?
 
